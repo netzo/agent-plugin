@@ -42,7 +42,20 @@
       },
       "openai": {
         "privacyUrl": "https://netzo.ai/privacy",
-        "supportUrl": "https://netzo.ai/en/docs/surfaces/mcp"
+        "supportUrl": "https://netzo.ai/en/docs/surfaces/mcp",
+        "auth": {
+          "type": "oauth",
+          "client": {
+            "mode": "dcr"
+          },
+          "authorizationUrl": "https://app.netzo.ai/api/auth/oauth2/authorize",
+          "tokenUrl": "https://app.netzo.ai/api/auth/oauth2/token",
+          "registrationUrl": "https://app.netzo.ai/api/auth/oauth2/register",
+          "resource": "https://app.netzo.ai/mcp",
+          "baseScopes": ["openid", "profile", "email"],
+          "defaultScopes": ["openid", "profile", "email", "offline_access"],
+          "oidcEnabled": true
+        }
       },
       "grok": {
         "category": "productivity"

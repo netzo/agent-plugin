@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "netzo",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Operational ERP. Agents read and update live company records.",
   "author": {
     "name": "Netzo (Rokaware SAPI de CV)",
@@ -41,8 +41,14 @@
         "marketplace": "netzo-plugins"
       },
       "openai": {
-        "privacyUrl": "https://netzo.ai/privacy",
+        "displayName": "Netzo",
+        "shortDescription": "Operational ERP for teams",
+        "category": "Productivity",
+        "privacyUrl": "https://netzo.ai/en/legal/privacy-notice",
+        "termsUrl": "https://netzo.ai/en/legal/website-terms",
         "supportUrl": "https://netzo.ai/en/docs/surfaces/mcp",
+        "logo": "./assets/icon.svg",
+        "capabilities": ["Interactive", "Write"],
         "auth": {
           "type": "oauth",
           "client": {

@@ -1,6 +1,6 @@
 {
   "name": "netzo",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Operational ERP. Agents read and update live company records.",
   "author": {
     "name": "Netzo (Rokaware SAPI de CV)",

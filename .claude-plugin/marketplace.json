@@ -7,7 +7,7 @@
     {
       "name": "netzo",
       "description": "Operational ERP. Agents read and update live company records.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "source": "./"
     }
   ]

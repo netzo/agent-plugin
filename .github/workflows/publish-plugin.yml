@@ -1,0 +1,19 @@
+name: Publish Agent Plugin
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: miguelrk/agent-plugin-publish@v1
+        with:
+          targets: mcp-registry,claude,cursor,openai,github,grok

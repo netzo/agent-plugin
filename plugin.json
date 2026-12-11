@@ -1,0 +1,52 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "netzo",
+  "version": "0.1.0",
+  "description": "Operational ERP. Agents read and update live company records.",
+  "author": {
+    "name": "Netzo (Rokaware SAPI de CV)",
+    "url": "https://netzo.ai"
+  },
+  "homepage": "https://netzo.ai",
+  "repository": "https://github.com/netzo/agent-plugin",
+  "license": "MIT",
+  "keywords": [
+    "erp",
+    "inventory",
+    "fifo",
+    "manufacturing",
+    "warehouse",
+    "accounting",
+    "cfdi",
+    "mcp"
+  ],
+  "extensions": {
+    "dev.agent-plugin-publish": {
+      "targets": [
+        "mcp-registry",
+        "claude",
+        "cursor",
+        "openai",
+        "github",
+        "grok"
+      ],
+      "mcpRegistry": {
+        "name": "ai.netzo/app",
+        "title": "Netzo"
+      },
+      "claude": {
+        "marketplace": "netzo-plugins"
+      },
+      "github": {
+        "marketplace": "netzo-plugins"
+      },
+      "openai": {
+        "privacyUrl": "https://netzo.ai/privacy",
+        "supportUrl": "https://netzo.ai/en/docs/surfaces/mcp"
+      },
+      "grok": {
+        "category": "productivity"
+      }
+    }
+  }
+}

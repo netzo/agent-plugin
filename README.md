@@ -21,6 +21,16 @@ This repository is an [Agent Plugins 1.0](https://agent-plugins.org) package poi
 └── mcp.json       # Streamable HTTP MCP server (https://app.netzo.ai/mcp)
 ```
 
+## Capabilities & Safety
+
+All tools enforce the signed-in user's role-based access control (RBAC) and tenant isolation:
+
+- **Read & discover:** List accessible tables, inspect schemas, search metadata, query/count/aggregate records, and load workflow skills.
+- **Write & delete:** Create, update, bulk-import, and **delete** ERP records, and upload/attach files.
+- **Workflow actions:** Execute permitted business actions that can approve, post, archive, **send or share** documents, stamp fiscal invoices, or **change user/role access** when the user's role permits it.
+- **Confirmation & audit:** Destructive actions require explicit confirmation (elicitation or `confirm: true`), and every write is recorded in Netzo's audit log.
+- **Optional fault reporting:** `send_feedback` reports a short MCP fault description to Netzo maintainers only when requested or confirmed by the user.
+
 ## Connect
 
 Clients that support MCP OAuth connect directly to `https://app.netzo.ai/mcp` — sign in and the agent acts with your permissions. For API-key auth, create a key in **Administration → Integrations → API keys** and send it in the `x-api-key` header.

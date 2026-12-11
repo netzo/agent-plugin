@@ -1,0 +1,22 @@
+{
+  "name": "netzo",
+  "version": "0.1.0",
+  "description": "Operational ERP. Agents read and update live company records.",
+  "author": {
+    "name": "Netzo (Rokaware SAPI de CV)",
+    "url": "https://netzo.ai"
+  },
+  "homepage": "https://netzo.ai",
+  "repository": "https://github.com/netzo/agent-plugin",
+  "license": "MIT",
+  "keywords": [
+    "erp",
+    "inventory",
+    "fifo",
+    "manufacturing",
+    "warehouse",
+    "accounting",
+    "cfdi",
+    "mcp"
+  ]
+}

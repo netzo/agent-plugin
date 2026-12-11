@@ -42,8 +42,8 @@ Uses [`miguelrk/agent-plugin-publish`](https://github.com/miguelrk/agent-plugin-
 
 ```bash
 # Validate plugin.json and mcp.json
-pnpx github:miguelrk/agent-plugin-publish#v0.1.0 check
+pnpx github:miguelrk/agent-plugin-publish#v0.1.1 check
 
-# Pack all marketplace targets (dry-run)
-pnpx github:miguelrk/agent-plugin-publish#v0.1.0 publish --dry-run
+# Sync marketplace manifests & pack all targets (dry-run)
+pnpx github:miguelrk/agent-plugin-publish#v0.1.1 pack --sync
 ```

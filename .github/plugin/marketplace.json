@@ -1,0 +1,18 @@
+{
+  "name": "netzo-plugins",
+  "owner": {
+    "name": "Netzo (Rokaware SAPI de CV)"
+  },
+  "metadata": {
+    "description": "Operational ERP. Agents read and update live company records.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "netzo",
+      "description": "Operational ERP. Agents read and update live company records.",
+      "version": "0.1.0",
+      "source": "./"
+    }
+  ]
+}
